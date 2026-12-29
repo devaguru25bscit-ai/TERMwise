@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment secrets
+.env
+.env.local
+.env.production
+server/.env
+client/.env
+
+# Local database runtime files
+server/data/*.sqlite
+server/data/*.sqlite-wal
+server/data/*.sqlite-shm
+
+# Web build outputs (regenerable via npm run build)
+client/dist/
+client/dist-mobile/
+
+# Android intermediate build artifacts & private signing keystore
+android-build/out/
+android-build/app/assets/www/
+android-build/*.keystore
+android-build/*.jks
+*.idsig
+
+# Note: Termwise-v1.0.0.apk is intentionally tracked for direct download.
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Balance Scale Icon representing Termwise Legal Literacy -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,32h4v40h-4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,72h28v4h-28z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,40h48v4h-48z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28c2.21,0 4,1.79 4,4s-1.79,4 -4,4s-4,-1.79 -4,-4s1.79,-4 4,-4z" />
+    <!-- Left Pan -->
+    <path
+        android:fillColor="#DBEAFE"
+        android:pathData="M24,56l9,-14l9,14zM24,56c0,4.97 4.03,9 9,9s9,-4.03 9,-9z" />
+    <!-- Right Pan -->
+    <path
+        android:fillColor="#DBEAFE"
+        android:pathData="M66,56l9,-14l9,14zM66,56c0,4.97 4.03,9 9,9s9,-4.03 9,-9z" />
+</vector>
